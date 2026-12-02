@@ -13,20 +13,14 @@ Deployment: Hosted on GitHub Pages, a live demonstration of low-overhead and hig
 
 Quick Access
 
-Live Site: https://anandhukrishne.github.io/Web/ 
+Live Site: [https://anandhukrishne.github.io/Web/ 
+](https://45studios.github.io/web45/)
 
-Personal Domain: https://anandhukrishne.tech
-
-Contact the Designer: anandhukrishne@gmail.com
+Contact the Designer: [anandhukrishne@gmail.com](mailto:anandhukrishne@gmail.com)
 
 Connect With Us
 Stay updated with our latest engineering and design projects:
 
 GitHub: @anandhukrishne
 
-Instagram: @anandhu.krishne
-
 YouTube: @45.stdios
-
-©2026 45|STUDioS. Created with ♥ in India-Bharata.
-Thank you for using this software
